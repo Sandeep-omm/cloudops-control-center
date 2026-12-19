@@ -136,4 +136,4 @@ The local Kubernetes deployment walkthrough is in [docs/kubernetes.md](docs/kube
 
 The AWS and Kubernetes deployments are optional extensions; the local Compose stack needs no cloud account. Free-tier eligibility and pricing vary, so check current provider pricing before creating cloud resources.
 
-See [the LinkedIn post draft](docs/linkedin-post.md) for a concise project summary that can be adapted when sharing the demo.
+
